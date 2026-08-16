@@ -50,5 +50,16 @@
                 sparkle:edSignature="2sJ2IfUU+lwNQuviadqjP+Q/MA872TPSiJiYSQ3OirW6rEhqwXqm1rkeo15dcvaf9lYIJQm3qoMy3asBXLiIDg=="
             />
         </item>
+            <item>
+            <title>SirVoice 1.1.16</title>
+            <sparkle:version>116</sparkle:version>
+            <sparkle:shortVersionString>1.1.16</sparkle:shortVersionString>
+            <enclosure
+                url="https://github.com/fitnessw/sircharge-releases/releases/download/v1.1.16/SirVoice-1.1.16.dmg"
+                length="24341562"
+                type="application/octet-stream"
+                sparkle:edSignature="+GC+9U8mqrz3iDRqaBetnMkBoqzv8lPCil6D1WhaXxAW8UmkIJYrjb0h3MgoxAhegECaWrlOvVPN2gVVqt4RAg=="
+            />
+        </item>
     </channel>
 </rss>
